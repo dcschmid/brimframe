@@ -22,7 +22,7 @@ export const games: readonly Game[] = [
       'Riff Racers is the arcade racer I’m working on. I’m building tracks with shortcuts and jumps, and tuning how the karts handle.',
     genre: 'Arcade Racing',
     status: 'In Development',
-    gameSiteUrl: null,
+    gameSiteUrl: 'https://riff-racers.brimframe.de/',
     logo: riffRacersLogo,
     artwork: riffRacersArtwork,
     artworkAlt:

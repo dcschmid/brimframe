@@ -97,9 +97,10 @@ links, the policy revision date and the correspondence retention policy. Changin
 changes too, reassess the Privacy page and provider configuration.
 
 Edit `src/config/games.ts` for genre, status, original assets and a game website
-URL. `gameSiteUrl: null` displays “Dedicated game site in development.” as a
-non-link status. Setting it to
-`https://riffracers.brimframe.de` activates the external CTA automatically. Change
+URL. `gameSiteUrl: null` displays “A separate website for the game is in
+development.” as a non-link status. Riff Racers has it set to
+`https://riff-racers.brimframe.de/`, which shows the “Visit the Riff Racers
+website” button on the home and games pages. Change
 the status centrally, or set it to `null` to omit it. Do not add speculative
 dates or fictitious games.
 
