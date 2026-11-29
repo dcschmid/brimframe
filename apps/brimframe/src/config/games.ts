@@ -1,5 +1,5 @@
 import type { ImageMetadata } from 'astro';
-import riffRacersArtwork from '../assets/devlog/2026-10-grid-fights-back/grid-fights-back-hero.webp';
+import riffRacersArtwork from '../assets/games/riff-racers/grid-fights-back-hero.webp';
 import riffRacersLogo from '../assets/games/riff-racers/logo.png';
 
 export interface Game {

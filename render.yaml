@@ -27,6 +27,75 @@ services:
         - tsconfig.tools.json
         - .prettierrc.json
         - .prettierignore
+    # The Riff Racers devlog posts moved to riff-racers.brimframe.de (2026-11-29).
+    # Each old address is redirected one to one, with and without the trailing slash.
+    routes:
+      - type: redirect
+        source: /devlog/riff-racers-beyond-the-finish-line-championship-career
+        destination: https://riff-racers.brimframe.de/devlog/riff-racers-beyond-the-finish-line-championship-career/
+      - type: redirect
+        source: /devlog/riff-racers-beyond-the-finish-line-championship-career/
+        destination: https://riff-racers.brimframe.de/devlog/riff-racers-beyond-the-finish-line-championship-career/
+      - type: redirect
+        source: /devlog/riff-racers-frostfire-run
+        destination: https://riff-racers.brimframe.de/devlog/riff-racers-frostfire-run/
+      - type: redirect
+        source: /devlog/riff-racers-frostfire-run/
+        destination: https://riff-racers.brimframe.de/devlog/riff-racers-frostfire-run/
+      - type: redirect
+        source: /devlog/riff-racers-into-the-cathedral
+        destination: https://riff-racers.brimframe.de/devlog/riff-racers-into-the-cathedral/
+      - type: redirect
+        source: /devlog/riff-racers-into-the-cathedral/
+        destination: https://riff-racers.brimframe.de/devlog/riff-racers-into-the-cathedral/
+      - type: redirect
+        source: /devlog/riff-racers-iron-chorus-reworked
+        destination: https://riff-racers.brimframe.de/devlog/riff-racers-iron-chorus-reworked/
+      - type: redirect
+        source: /devlog/riff-racers-iron-chorus-reworked/
+        destination: https://riff-racers.brimframe.de/devlog/riff-racers-iron-chorus-reworked/
+      - type: redirect
+        source: /devlog/riff-racers-razorline-riot
+        destination: https://riff-racers.brimframe.de/devlog/riff-racers-razorline-riot/
+      - type: redirect
+        source: /devlog/riff-racers-razorline-riot/
+        destination: https://riff-racers.brimframe.de/devlog/riff-racers-razorline-riot/
+      - type: redirect
+        source: /devlog/riff-racers-road-to-first-demo
+        destination: https://riff-racers.brimframe.de/devlog/riff-racers-road-to-first-demo/
+      - type: redirect
+        source: /devlog/riff-racers-road-to-first-demo/
+        destination: https://riff-racers.brimframe.de/devlog/riff-racers-road-to-first-demo/
+      - type: redirect
+        source: /devlog/riff-racers-the-grid-fights-back
+        destination: https://riff-racers.brimframe.de/devlog/riff-racers-the-grid-fights-back/
+      - type: redirect
+        source: /devlog/riff-racers-the-grid-fights-back/
+        destination: https://riff-racers.brimframe.de/devlog/riff-racers-the-grid-fights-back/
+      - type: redirect
+        source: /devlog/riff-racers-the-interface-joins-the-race
+        destination: https://riff-racers.brimframe.de/devlog/riff-racers-the-interface-joins-the-race/
+      - type: redirect
+        source: /devlog/riff-racers-the-interface-joins-the-race/
+        destination: https://riff-racers.brimframe.de/devlog/riff-racers-the-interface-joins-the-race/
+      - type: redirect
+        source: /devlog/riff-racers-thunderforge
+        destination: https://riff-racers.brimframe.de/devlog/riff-racers-thunderforge/
+      - type: redirect
+        source: /devlog/riff-racers-thunderforge/
+        destination: https://riff-racers.brimframe.de/devlog/riff-racers-thunderforge/
+      - type: redirect
+        source: /devlog/riff-racers-under-the-hood
+        destination: https://riff-racers.brimframe.de/devlog/riff-racers-under-the-hood/
+      - type: redirect
+        source: /devlog/riff-racers-under-the-hood/
+        destination: https://riff-racers.brimframe.de/devlog/riff-racers-under-the-hood/
+      - type: redirect
+        source: /devlog/riff-racers-when-the-weather-changes-the-race
+        destination: https://riff-racers.brimframe.de/devlog/riff-racers-when-the-weather-changes-the-race/
+      - type: redirect
+        source: /devlog/riff-racers-when-the-weather-changes-the-race/
+        destination: https://riff-racers.brimframe.de/devlog/riff-racers-when-the-weather-changes-the-race/
     headers:
       - path: /*
         name: X-Content-Type-Options

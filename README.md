@@ -217,6 +217,13 @@ nearby border shades remain distinct. The literal `theme-color` metadata in
 
 ## Devlog authoring
 
+The eleven Riff Racers posts (October to November 2026) moved to
+`riff-racers.brimframe.de/devlog/` on 2026-11-29 and are no longer in this
+repository. `render.yaml` redirects their old addresses one to one. The four
+gameplay captures that the home page, the games page and the game record use
+stayed in `src/assets/games/riff-racers/`. This devlog is empty until the next
+studio post; the empty state points to the Riff Racers devlog.
+
 Create a flat, kebab-case `.md` file in `src/content/devlog/`; use `.mdx` when
 the article embeds figures (see below).
 

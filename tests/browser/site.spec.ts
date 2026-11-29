@@ -111,7 +111,10 @@ test('the brand and game introduction have readable names and an informative gam
     .toBeGreaterThan(0);
   await expect(
     page.getByRole('link', { name: 'The racing AI' }),
-  ).toHaveAttribute('href', '/devlog/riff-racers-the-grid-fights-back/');
+  ).toHaveAttribute(
+    'href',
+    'https://riff-racers.brimframe.de/devlog/riff-racers-the-grid-fights-back/',
+  );
 });
 
 test('mobile menu works with pointer, keyboard and Escape', async ({
