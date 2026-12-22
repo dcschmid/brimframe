@@ -26,7 +26,7 @@ const {
 } = Astro.props;
 const fullTitle =
   title === site.name
-    ? `${site.name} — Solo Game Studio & Riff Racers`
+    ? `${site.name} — Solo Game Studio & Riffcharged Racing`
     : `${title} — ${site.name}`;
 const canonical = new URL(Astro.url.pathname, site.url).href;
 const socialImage = image ? new URL(image, site.url).href : null;

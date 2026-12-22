@@ -59,7 +59,7 @@ test('desktop navigation reaches Games and only the real game appears', async ({
     .click();
   await expect(page).toHaveURL(/\/games\/$/);
   await expect(
-    page.getByRole('heading', { name: 'Riff Racers', exact: true }),
+    page.getByRole('heading', { name: 'Riffcharged Racing', exact: true }),
   ).toBeVisible();
   await expect(page.locator('.game-spotlight')).toHaveCount(1);
   await expect(page.locator('[aria-current="page"]')).toHaveText('Games');
@@ -67,7 +67,7 @@ test('desktop navigation reaches Games and only the real game appears', async ({
     .locator('.game-spotlight')
     .filter({ has: page.locator('#riff-racers-title') });
   const gameSiteLink = feature.getByRole('link', {
-    name: 'Visit the Riff Racers website',
+    name: 'Visit the Riffcharged Racing website',
   });
   if (await gameSiteLink.count()) {
     await expect(gameSiteLink).toHaveAttribute('href', /^https:\/\//);
@@ -83,14 +83,16 @@ test('the brand and game introduction have readable names and an informative gam
   page,
 }) => {
   await page.goto('/');
-  await expect(page).toHaveTitle('BrimFrame — Solo Game Studio & Riff Racers');
+  await expect(page).toHaveTitle(
+    'BrimFrame — Solo Game Studio & Riffcharged Racing',
+  );
   const brand = page.locator('.site-header .brand-link');
   await expect(brand).toHaveAccessibleName('BRIMFRAME Independent Games home');
   await expect(brand.locator('svg')).toBeVisible();
   await expect(brand.locator('svg')).toHaveAttribute('aria-hidden', 'true');
   const headline = page.getByRole('heading', {
     level: 1,
-    name: 'I’m making Riff Racers.',
+    name: 'I’m making Riffcharged Racing.',
   });
   await expect(headline).toBeVisible();
   await expect(
@@ -101,7 +103,7 @@ test('the brand and game introduction have readable names and an informative gam
   ).toBeVisible();
   const gameplay = page.locator('.hero-scene img');
   await expect(gameplay).toHaveAccessibleName(
-    'Karts racing side by side on the Iron Chorus track in Riff Racers.',
+    'Karts racing side by side on the Iron Chorus track in Riffcharged Racing.',
   );
   await expect(gameplay).toBeVisible();
   await expect
@@ -220,7 +222,7 @@ test('mobile content and navigation work without JavaScript', async ({
     .getByRole('link', { name: 'Games', exact: true })
     .click();
   await expect(
-    page.getByRole('heading', { name: 'Riff Racers', exact: true }),
+    page.getByRole('heading', { name: 'Riffcharged Racing', exact: true }),
   ).toBeVisible();
   await context.close();
 });

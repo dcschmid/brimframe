@@ -1,11 +1,12 @@
-# Riff Racers production assets
+# Riffcharged Racing production assets
 
-`logo.png` is the original transparent Riff Racers logo supplied by the owner as
-“Neon Chrome Riff Racers Logo.png”. It is copied unchanged: 2172 × 724 pixels,
-RGBA PNG. The SHA-256 of the original and repository copy is:
+The game was called Riff Racers until December 2026; the folder keeps the
+internal game id. `logo.png` is the transparent Riffcharged Racing logo supplied
+by the owner in the rebranding package v1.0 (`riffcharged-logo-master.png`). It
+is copied unchanged: 2172 × 724 pixels, RGBA PNG. The SHA-256 of the original and repository copy is:
 
 ```text
-52c6ccd6533a0a7a95a5a867dea58f39b9be643758617e9e8c57f7a73fc6bcde
+bd9c02c25b1a32b6c8acc57e29e295ca42bd9b76bf382e0b6eb62a7371479c20
 ```
 
 `src/config/games.ts` imports the original metadata. Astro's `Picture`
@@ -17,7 +18,7 @@ no derivative upscales the source. The
 AVIF and WebP rows keep the logo's alpha channel; the lossless PNG row is the
 transparency guarantee for older browsers: it sets no numeric `quality`, which
 avoids enabling Sharp's palette quantisation. The browser picks AVIF first,
-then WebP, then PNG; the 1.5 MB source is never served. Its empty alt avoids
+then WebP, then PNG; the 1.2 MB source is never served. Its empty alt avoids
 repeating the adjacent game heading.
 Design boards are references only and are not used as production artwork.
 
@@ -40,5 +41,6 @@ stay in the owner's Downloads folder.
 | `grid-fights-back-iron-chorus-side-by-side.webp` | `select-08-iron-chorus-imani-side-by-side` | `0d33a5a3d5e4414c950b645e2a036add69567a421f53e830ec96e244cb880225` |
 
 The Riff Racers devlog posts and the other devlog images moved to
-`riff-racers.brimframe.de` (2026-11-29); these four stayed because the home page,
-the games page and the game record use them.
+`riff-racers.brimframe.de` (2026-11-29); these four stayed for the home page, the
+games page and the game record. `grid-fights-back-hero.webp` is not used since the
+rename: its start gantry shows the former name. It stays unedited.

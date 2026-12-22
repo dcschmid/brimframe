@@ -7,7 +7,7 @@ export const GET = async (context: APIContext) => {
   const posts = await getPublishedPosts();
   return rss({
     title: `${site.name} Devlog`,
-    description: `Development notes from ${site.developerName} on making Riff Racers.`,
+    description: `Development notes from ${site.developerName} on making Riffcharged Racing.`,
     site: context.site ?? new URL(site.url),
     items: posts.map((post) => ({
       title: post.data.title,

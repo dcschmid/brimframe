@@ -3,7 +3,7 @@
 The first studio website for **BrimFrame**, an independent solo game studio by
 **Daniel Schmid**, based in Germany. Built as a static Astro site with TypeScript,
 semantic HTML and CSS. The public site is English only.
-Riff Racers is the only current game. There is no press section, newsletter,
+Riffcharged Racing (called Riff Racers until December 2026) is the only current game. There is no press section, newsletter,
 contact backend or standalone game application. Fathom provides website analytics.
 
 ## Workspace
@@ -98,9 +98,10 @@ changes too, reassess the Privacy page and provider configuration.
 
 Edit `src/config/games.ts` for genre, status, original assets and a game website
 URL. `gameSiteUrl: null` displays “A separate website for the game is in
-development.” as a non-link status. Riff Racers has it set to
-`https://riff-racers.brimframe.de/`, which shows the “Visit the Riff Racers
-website” button on the home and games pages. Change
+development.” as a non-link status. Riffcharged Racing has it set to
+`https://riff-racers.brimframe.de/` until the new address is live, which shows the
+“Visit the Riffcharged Racing website” button on the home and games pages. The
+game's `id` stays `riff-racers`: it is internal. Change
 the status centrally, or set it to `null` to omit it. Do not add speculative
 dates or fictitious games.
 
@@ -136,7 +137,7 @@ games. Use these rules when drafting or editing, including AI-assisted work:
 
 ## Artwork and fonts
 
-The owner-supplied transparent Riff Racers logo is included unchanged as
+The owner-supplied transparent Riffcharged Racing logo is included unchanged as
 `src/assets/games/riff-racers/logo.png` and imported in `src/config/games.ts`.
 The original PNG source remains byte-for-byte unchanged. Astro's required Sharp
 image processor is installed explicitly and version-pinned in the app. It runs
@@ -156,7 +157,7 @@ have been cropped, traced or embedded.
 Owned game artwork is assigned to `artwork` with `artworkAlt`. Astro's
 `Picture` component generates responsive image derivatives. Below-fold images
 are lazy-loaded with intrinsic dimensions. The homepage hero uses an existing
-Riff Racers gameplay image beside its HTML introduction, stacking below the
+Riffcharged Racing gameplay image beside its HTML introduction, stacking below the
 copy on small screens. The original game logo remains intact in the game
 feature. The former decorative frame illustration and its component are no
 longer used.
@@ -223,7 +224,7 @@ The eleven Riff Racers posts (October to November 2026) moved to
 repository. `render.yaml` redirects their old addresses one to one. The four
 gameplay captures that the home page, the games page and the game record use
 stayed in `src/assets/games/riff-racers/`. This devlog is empty until the next
-studio post; the empty state points to the Riff Racers devlog.
+studio post; the empty state points to the Riffcharged Racing devlog.
 
 Create a flat, kebab-case `.md` file in `src/content/devlog/`; use `.mdx` when
 the article embeds figures (see below).

@@ -37,4 +37,4 @@ Git history is unavailable in this checkout; no established commit convention ca
 
 ## Content & Design Constraints
 
-Preserve the frozen V1 design except for usability or accessibility fixes. Keep copy factual and solo-studio focused. Publish devlog entries only with explicit `draft: false`. Preserve the original Riff Racers logo and keep dependencies pinned with the lockfile.
+Preserve the frozen V1 design except for usability or accessibility fixes. Keep copy factual and solo-studio focused. Publish devlog entries only with explicit `draft: false`. Preserve the supplied Riffcharged Racing logo and keep dependencies pinned with the lockfile.

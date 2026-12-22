@@ -1,6 +1,6 @@
 import type { ImageMetadata } from 'astro';
-import riffRacersArtwork from '../assets/games/riff-racers/grid-fights-back-hero.webp';
-import riffRacersLogo from '../assets/games/riff-racers/logo.png';
+import riffchargedArtwork from '../assets/games/riff-racers/grid-fights-back-frostfire-attack.webp';
+import riffchargedLogo from '../assets/games/riff-racers/logo.png';
 
 export interface Game {
   id: string;
@@ -16,16 +16,17 @@ export interface Game {
 
 export const games: readonly Game[] = [
   {
+    // Internal id from before the rename; the devlog schema and the page anchor use it.
     id: 'riff-racers',
-    title: 'Riff Racers',
+    title: 'Riffcharged Racing',
     description:
-      'Riff Racers is the arcade racer I’m working on. I’m building tracks with shortcuts and jumps, and tuning how the karts handle.',
+      'Riffcharged Racing is the arcade racer I’m working on. I’m building tracks with shortcuts and jumps, and tuning how the karts handle.',
     genre: 'Arcade Racing',
     status: 'In Development',
     gameSiteUrl: 'https://riff-racers.brimframe.de/',
-    logo: riffRacersLogo,
-    artwork: riffRacersArtwork,
+    logo: riffchargedLogo,
+    artwork: riffchargedArtwork,
     artworkAlt:
-      'Twelve karts racing from the Iron Chorus starting grid beneath the Riff Racers gantry.',
+      'A pack of karts racing past ice and snow on the Frostfire Run track.',
   },
 ];
