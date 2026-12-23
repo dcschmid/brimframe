@@ -99,7 +99,7 @@ changes too, reassess the Privacy page and provider configuration.
 Edit `src/config/games.ts` for genre, status, original assets and a game website
 URL. `gameSiteUrl: null` displays “A separate website for the game is in
 development.” as a non-link status. Riffcharged Racing has it set to
-`https://riff-racers.brimframe.de/` until the new address is live, which shows the
+`https://riffcharged-racing.brimframe.de/`, which shows the
 “Visit the Riffcharged Racing website” button on the home and games pages. The
 game's `id` stays `riff-racers`: it is internal. Change
 the status centrally, or set it to `null` to omit it. Do not add speculative
@@ -220,7 +220,7 @@ nearby border shades remain distinct. The literal `theme-color` metadata in
 ## Devlog authoring
 
 The eleven Riff Racers posts (October to November 2026) moved to
-`riff-racers.brimframe.de/devlog/` on 2026-11-29 and are no longer in this
+`riffcharged-racing.brimframe.de/devlog/` on 2026-11-29 and are no longer in this
 repository. `render.yaml` redirects their old addresses one to one. The four
 gameplay captures that the home page, the games page and the game record use
 stayed in `src/assets/games/riff-racers/`. This devlog is empty until the next

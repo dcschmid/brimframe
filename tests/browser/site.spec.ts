@@ -115,7 +115,7 @@ test('the brand and game introduction have readable names and an informative gam
     page.getByRole('link', { name: 'The racing AI' }),
   ).toHaveAttribute(
     'href',
-    'https://riff-racers.brimframe.de/devlog/riff-racers-the-grid-fights-back/',
+    'https://riffcharged-racing.brimframe.de/devlog/riff-racers-the-grid-fights-back/',
   );
 });
 
